@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة osm2geojson للغة APL
 
 مكتبة osm2geojson للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `osm2geojson`.
